@@ -1,6 +1,6 @@
 # blAIne
 
-## **Transparency, Honesty, Agency**
+## Transparency, Honesty, Agency
 
 **blAIne is governed AI infrastructure designed to serve people through transparency, education, accountability, honesty, and shared understanding, allowing human agency to be the priority.**
 
